@@ -10,3 +10,24 @@ FROM orders;
 SELECT COUNT(*) as refunded_orders
 FROM orders
 WHERE status = 'Refunded';
+
+-- Q2. Total revenue (completed orders only)
+
+SELECT ROUND(SUM(order_total), 2) AS total_revenue
+FROM orders
+WHERE status = 'Completed';
+
+-- Q3. Revenue by category (completed orders only), highest first
+SELECT category, ROUND(SUM(order_total), 2) AS revenue
+FROM orders
+WHERE status = 'Completed'
+GROUP BY category
+ORDER BY revenue DESC;
+
+
+
+
+
+
+
+
