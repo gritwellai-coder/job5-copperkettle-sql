@@ -56,3 +56,8 @@ SELECT order_id, order_date, customer_id, customer_city, product_name, order_tot
 FROM orders
 WHERE order_total >= 50 AND status = 'Completed'
 ORDER BY order_total DESC;
+
+-- Q7. check: how many different customers placed these orders?
+SELECT COUNT(DISTINCT customer_id) AS customers
+FROM orders
+WHERE order_total >= 50 AND status = 'Completed';
