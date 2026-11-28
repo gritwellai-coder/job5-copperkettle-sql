@@ -61,3 +61,13 @@ ORDER BY order_total DESC;
 SELECT COUNT(DISTINCT customer_id) AS customers
 FROM orders
 WHERE order_total >= 50 AND status = 'Completed';
+
+-- Q8. Orders and revenue by city (completed orders only), most orders first 
+SELECT
+	customer_city,
+	COUNT(*) AS orders,
+	ROUND(SUM(order_total), 2) AS revenue
+FROM orders
+WHERE status = 'Completed'
+GROUP BY customer_city
+ORDER BY orders DESC;
