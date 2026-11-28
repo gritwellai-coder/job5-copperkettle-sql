@@ -23,6 +23,8 @@ Daniel Hughes runs a small online tea shop in Manchester, UK, selling loose-leaf
 
 The database was opened **read-only**, so the client's data was never changed. Revenue figures use **completed orders only**; refunded orders are excluded.
 
+![Monthly orders and revenue query in DB Browser](images/q6-monthly-trend.png)
+
 ## Questions and answers
 
 | # | Question | Answer |
