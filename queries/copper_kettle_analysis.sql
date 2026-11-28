@@ -66,7 +66,8 @@ WHERE order_total >= 50 AND status = 'Completed';
 SELECT
 	customer_city,
 	COUNT(*) AS orders,
-	ROUND(SUM(order_total), 2) AS revenue
+	ROUND(SUM(order_total), 2) AS revenue,
+	ROUND(AVG(order_total), 2) AS avg_order_value
 FROM orders
 WHERE status = 'Completed'
 GROUP BY customer_city
